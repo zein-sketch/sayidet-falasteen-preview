@@ -57,8 +57,8 @@
 <section class="support"><div class="wrap"><div><h2>الشراكات والمساهمات الكبرى</h2></div><p>نرحّب بالتواصل مع الأفراد والمؤسسات والشركات المهتمة بمساهمات أكبر أو شراكات لدعم البرامج، بما فيها مدارس غزة للغد. ويمكن مشاركة موازنات البرامج وفرص الرعاية التفصيلية عند الطلب.</p><div class="ctas"><a class="btn btn-ivory" href="/ar/contact?type=partnership">ناقش فرصة شراكة <svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></div></div></section>
 </main><script>
 (function(){
-  /* Stripe Payment Links. Leave empty until the live account is approved; then add one link per amount. */
-  var SF_PAY={};
+  /* Stripe Payment Links (live, foundation account). One link per amount; 'other' lets the donor choose. */
+  var SF_PAY={"50":"https://donate.stripe.com/00wcN5fzY9We71GerZ8Ra00","100":"https://donate.stripe.com/9B68wP0F4d8qcm0abJ8Ra01","250":"https://donate.stripe.com/eVq3cv87w2tMbhWdnV8Ra02","500":"https://donate.stripe.com/5kQ7sL3Rgd8q99O5Vt8Ra03","other":"https://donate.stripe.com/5kQ5kDdrQ1pIdq4gA78Ra04"};
   var M={"req": "يرجى تعبئة هذا الحقل.", "email": "يرجى إدخال بريد إلكتروني صحيح.", "consent": "يرجى تأكيد موافقتكم على سياسة الخصوصية.", "amount": "يرجى اختيار مبلغ أو إدخاله.", "fail": "عذرًا، تعذّر إرسال رسالتكم. يرجى المحاولة مرة أخرى بعد قليل.", "sending": "جارٍ الإرسال…"};
   var payOn=document.querySelector('.dform')&&Object.keys(SF_PAY).length>0;
   if(payOn){var pn=document.querySelector('.dform .prenote'),pb=document.querySelector('.dform button[type=submit]');
